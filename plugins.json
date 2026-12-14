@@ -21,7 +21,7 @@
   },
   {
     "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
-    "fileHash": "sha256-1f788b3c505b4d784a97c7ebdf447e922e7c7d897948ac9b43265bae0ba5f1d3",
+    "fileHash": "sha256-a037e91dd2cb74744f842ebe6eb80f581508459f0976e1cbf44f810e9f756078",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/muhdakmal6453-alt/JAVX-CloudStream-Repo",
     "fileSize": 20690,
@@ -33,7 +33,7 @@
     "tvTypes": [
       "NSFW"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "Kiss18Provider",
     "description": "Kiss18 video catalogue provider",
     "url": "https://raw.githubusercontent.com/muhdakmal6453-alt/JAVX-CloudStream-Repo/main/Kiss18Provider.cs3",

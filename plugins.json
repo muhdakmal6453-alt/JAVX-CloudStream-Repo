@@ -1,22 +1,23 @@
 [
   {
     "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
-    "fileHash": "sha256-37be9709a39c71a56dfc77d6b78f5605c9a9d36eb0240405406525e17ac07a00",
+    "fileHash": "sha256-f7bc10bfd710c6eb200b59af970f55f2ed07eaee99a70d9eeb8eed604925f98d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/muhdakmal6453-alt/JAVX-CloudStream-Repo",
-    "fileSize": 20454,
+    "fileSize": 35275,
     "status": 1,
     "language": "en",
     "authors": [
       "JAVX CloudStream"
     ],
     "tvTypes": [
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
     "version": 1,
     "internalName": "ExampleProvider",
-    "description": "JAVX.CC video catalog provider",
+    "description": "JAVX.CC and Kiss18 video providers",
     "url": "https://raw.githubusercontent.com/muhdakmal6453-alt/JAVX-CloudStream-Repo/main/ExampleProvider.cs3",
-    "name": "JAVX.CC"
+    "name": "ExampleProvider"
   }
 ]

@@ -11,14 +11,13 @@
       "JAVX CloudStream"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries"
+      "Movie"
     ],
     "version": 1,
     "internalName": "ExampleProvider",
-    "description": "JAVX.CC and Kiss18 video providers",
+    "description": "JAVX.CC video catalogue provider",
     "url": "https://raw.githubusercontent.com/muhdakmal6453-alt/JAVX-CloudStream-Repo/main/ExampleProvider.cs3",
-    "name": "ExampleProvider"
+    "name": "JAVX.CC"
   },
   {
     "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
@@ -38,6 +37,6 @@
     "internalName": "Kiss18Provider",
     "description": "Kiss18 video catalogue provider",
     "url": "https://raw.githubusercontent.com/muhdakmal6453-alt/JAVX-CloudStream-Repo/main/Kiss18Provider.cs3",
-    "name": "Kiss18Provider"
+    "name": "Kiss18"
   }
 ]

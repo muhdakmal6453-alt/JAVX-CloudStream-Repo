@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
-    "fileHash": "sha256-f7bc10bfd710c6eb200b59af970f55f2ed07eaee99a70d9eeb8eed604925f98d",
+    "fileHash": "sha256-ae023f745b69e4702c0a656c7fee2eb8b28343dfdcd3213d7bf42b350d41c19f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/muhdakmal6453-alt/JAVX-CloudStream-Repo",
-    "fileSize": 35275,
+    "fileSize": 20454,
     "status": 1,
     "language": "en",
     "authors": [
@@ -13,7 +13,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "ExampleProvider",
     "description": "JAVX.CC video catalogue provider",
     "url": "https://raw.githubusercontent.com/muhdakmal6453-alt/JAVX-CloudStream-Repo/main/ExampleProvider.cs3",
@@ -21,10 +21,10 @@
   },
   {
     "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
-    "fileHash": "sha256-e56acf3f05ed15e6943d881fb2e611c558ab03ac87b3f3190f7be47d895352ce",
+    "fileHash": "sha256-319065cb411e9f2c980986d12e63cc499505a52a00d2d11feed0669114bbfd22",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/muhdakmal6453-alt/JAVX-CloudStream-Repo",
-    "fileSize": 20638,
+    "fileSize": 20639,
     "status": 1,
     "language": "en",
     "authors": [
@@ -33,7 +33,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Kiss18Provider",
     "description": "Kiss18 video catalogue provider",
     "url": "https://raw.githubusercontent.com/muhdakmal6453-alt/JAVX-CloudStream-Repo/main/Kiss18Provider.cs3",

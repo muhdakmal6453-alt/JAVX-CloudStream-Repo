@@ -1,0 +1,8 @@
+{
+  "name": "JAVX CloudStream Repository",
+  "description": "Personal JAVX.CC CloudStream extension",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/muhdakmal6453-alt/JAVX-CloudStream-Repo/main/plugins.json"
+  ]
+}
